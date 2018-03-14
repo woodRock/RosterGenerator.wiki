@@ -1,4 +1,4 @@
-# RandomRoster
+## Introduction
 The random roster is a proof of concept. It generates a
 roster without any decision making behind it. The purpose
 of this class was to help design the user interface without
