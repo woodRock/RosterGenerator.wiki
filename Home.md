@@ -5,8 +5,8 @@ or applied to different workplaces.
 ## TODO
 * [X] [Text Interface](https://github.com/woodRock/RosterGenerator/wiki/Text-User-Interface)
 * [X] [Random Roster](https://github.com/woodRock/RosterGenerator/wiki/Random-Roster)
-* [ ] [Logic](https://github.com/woodRock/RosterGenerator/wiki/User-Command-Interface)
-* [X] User Commands
+* [ ] Logic
+* [X] [User Commands](https://github.com/woodRock/RosterGenerator/wiki/User-Command-Interface)
 * [ ] Visual Interface 
 * [ ] File IO
 * [ ] Web front-end
