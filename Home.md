@@ -5,6 +5,8 @@ or applied to different workplaces.
 ## TODO
 * [X] Text Interface
 * [X] Random Roster
-* [ ] Smart Roster
+* [ ] Logic
 * [X] User Commands
 * [ ] Visual Interface 
+* [ ] File IO
+* [ ] Web front-end
