@@ -4,7 +4,7 @@ in a given workplace. With heuristics making the decisions that can be easily ad
 or applied to different workplaces.
 ## TODO
 * [X] Text Interface
-* [X] Random Roster
+* [X] [Random Roster](https://github.com/woodRock/RosterGenerator/wiki/Random-Roster)
 * [ ] Logic
 * [X] User Commands
 * [ ] Visual Interface 
