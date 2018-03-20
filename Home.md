@@ -3,7 +3,7 @@
 This software is designed to try to implement intelligent roster allocations
 in a given workplace. With heuristics making the decisions that can be easily added
 or applied to different workplaces.
-# Mini TODO
+## Mini TODO
 * [ ] Test Suite for full coverage of the current code
 * [ ] Refactor and Rewrite everything
 
